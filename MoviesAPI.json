@@ -1,0 +1,27 @@
+[
+    {
+        "heroname":"vikram",
+        "heroine":"sada",
+        "Director":"shankar",
+        "MovieName":"Aparichitudu",
+        "poster":"https://pbs.twimg.com/media/GNyePcFWYAADy6C.jpg"
+        },{
+            "heroname":"rajinikanth",
+            "heroine":"aishwaryarai",
+            "Director":"shankar",
+            "MovieName":"Robo",
+            "poster":"https://sund-images.sunnxt.com/101254/1000x1500_Enthiran_101254_3e37387e-eb17-4149-a0ed-b15702670ddd.jpg"
+    },{
+        "heroname":"siddarth",
+        "heroine":"genelia",
+        "Director":"shankar",
+        "MovieName":"Boys",
+        "poster":"https://sund-images.sunnxt.com/11338/1000x1500_BoysTelugu_11338_c7204add-bbae-4e40-b12c-c92e7ab34ee6.jpg"
+    },{
+        "heroname":"Ramcharan",
+        "heroine":"kiara",
+        "Director":"shankar",
+        "MovieName":"GameChanger",
+        "poster":"https://cdn.gulte.com/wp-content/uploads/2024/09/game-changer-ram-charan.jpg"
+    }
+]
